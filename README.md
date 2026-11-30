@@ -16,8 +16,6 @@
 
 - 🎓 **Fresh CS Graduate** from Ethiopia — ready to build and contribute
 - 🌍 Based in **Ethiopia**, open to remote & local opportunities
-- 🏥 Shipped **[BridgeMed](https://bridgemed.org)** — a live healthcare web platform
-- 🏨 Currently building a **website for a 4-star hotel**
 - 📱 Developing a **CS Exit Exam App** with Flutter & Firebase
 - 🎬 Tech YouTuber — **3K+ subscribers** on [SamTech](https://www.youtube.com/@samtech-samuelbirhanu1648), returning soon!
 - 💼 Past experience: IT at **Akass Engineering** | Spring Boot intern at **Atlas**
